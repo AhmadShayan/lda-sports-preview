@@ -1,0 +1,15 @@
+export const business = {
+  name: "LDA Sports Complex",
+  shortName: "LDA Sports",
+  tagline: "Train hard. Play harder.",
+  city: "Sabzazar",
+  cityLong: "Sabzazar, Lahore",
+  address: "Sabzazar Block G, Sabzazar Housing Scheme, Phase 1 & 2, Lahore",
+  phone: "0322 8888575",
+  phoneIntl: "923228888575",
+  rating: 4.6,
+  reviewCount: 87,
+  placeId: "ChIJm97gkQIDGTkRUnbvYwBw9Qc",
+  hoursSummary: "Open daily · Morning & Evening",
+  googleMapsQuery: "LDA Sports Complex Sabzazar Lahore",
+};
